@@ -25,6 +25,7 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Panela.
   - [Pudim de Leite](sobremesas/pudim-de-leite.md)
   - [Petit Gateau](sobremesas/petit-gateau.md)
   - [Bolinho de Chuva](sobremesas/bolinho-de-chuva.md)
+  - [Doce de Caju](sobremesas/doce-de-caju.md)
 
 ## Receitas ordenadas em ordem alfabética
 
