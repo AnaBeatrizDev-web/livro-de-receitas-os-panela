@@ -1,8 +1,7 @@
 # Sobremesas
 
 - [Bolinho de Chuva](bolinho-de-chuva.md)
-- [Brigadeiro]
-(Brigadeiro.md)
+- [Brigadeiro] (Brigadeiro.md)
 - [Petit Gateau](petit-gateau.md)
 - [Pudim de Leite](pudim-de-leite.md)
 
