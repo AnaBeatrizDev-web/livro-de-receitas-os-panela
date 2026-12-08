@@ -9,6 +9,7 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Panela.
   - [Salada de Macarrão](saladas/salada-de-macarrao.md)
   - [Salada Caesar](saladas/salada-caesar.md)
   - [Salada de Grão de Bico](saladas/salada-de-grao-de-bico.md)
+  - [Salada com Ovo](saladas/salada-de-alface-tomate-cenoura-com-ovo.md)
 - [Carnes](carnes/README.md)
   - [Strogonoff de Frango](carnes/strogonoff-de-frango.md)
   - [Frango Xadrez](carnes/frango-xadrez.md)
