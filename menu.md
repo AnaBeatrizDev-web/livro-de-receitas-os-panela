@@ -9,6 +9,7 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Panela.
   - [Salada de Macarrão](saladas/salada-de-macarrao.md)
   - [Salada Caesar](saladas/salada-caesar.md)
   - [Salada de Grão de Bico](saladas/salada-de-grao-de-bico.md)
+  - [Salada de Alface, Tomate e Cenoura com Ovo](saladas/salada-de-alface-tomate-cenoura-com-ovo.md)
 - [Carnes](carnes/README.md)
   - [Strogonoff de Frango](carnes/strogonoff-de-frango.md)
   - [Frango Xadrez](carnes/frango-xadrez.md)
@@ -26,6 +27,7 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Panela.
   - [Petit Gateau](sobremesas/petit-gateau.md)
   - [Bolinho de Chuva](sobremesas/bolinho-de-chuva.md)
   - [Brigadeiro](sobremesas/brigadeiro.md)
+  - [Doce de Caju](sobremesas/doce-de-caju.md)
 
 ## Receitas ordenadas em ordem alfabética
 
@@ -41,6 +43,7 @@ Aqui reunimos pratos deliciosos criados pela equipe Os Panela.
 - [Petit Gateau](sobremesas/petit-gateau.md)
 - [Pudim de Leite](sobremesas/pudim-de-leite.md)
 - [Salada Caesar](saladas/salada-caesar.md)
+- [Salada de Alface, Tomate e Cenoura com Ovo](saladas/salada-de-alface-tomate-cenoura-com-ovo.md)
 - [Salada de Grão de Bico](saladas/salada-de-grao-de-bico.md)
 - [Salada de Macarrão](saladas/salada-de-macarrao.md)
 - [Sopa de Legumes](sopas/sopa-de-legumes.md)
